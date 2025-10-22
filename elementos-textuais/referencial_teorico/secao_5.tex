@@ -1,0 +1,57 @@
+\section{Seção de quadros e tabelas}
+
+\subsection{Quadro}
+
+Nós temos o Quadro \ref{tab:literatura} para exemplificar.
+
+\begin{quadro}[H]
+    \caption{\label{tab:literatura}Resumo de problemas da Literatura}
+    % \resizebox{\textwidth}{!}{ 
+    % Esta opção faz com que o texto seja dimensionado ao "espaço livre". Se quiser ver como funciona, habilite
+    \begin{tabular}{|l|l|l|}
+        \hline
+        Artigos   & Área de atuação      & Outras informações \\ \hline
+        Autores 1 & Hospital             & Informações 1      \\ \hline
+        Autores 2 & Indústria madeireira & Informações 2      \\ \hline
+        Autores 3 & Indústria de cigarro & Informações 3      \\ \hline
+    \end{tabular}
+    % }
+\end{quadro}
+
+Importante mencionar que esse "[H]", seja em quadros, em tabelas ou em imagens obriga que o objeto seja posicionado como está no texto. Caso contrário, ele será posicionado em uma outra posição, acredito que perto, mas onde encaixar melhor.
+
+\subsection{Tabela}
+
+
+\begin{table}[ht]
+    \centering
+    \caption{Preços de alimentos em dólares de 1900-1952 a
+    1995-1997}
+    \begin{supertabular}{m{3.6cm}m{3.7cm}m{3.6cm}m{3.0cm}}
+        \hline
+        \multicolumn{1}{m{3.636cm}|}{\centering{ ALIMENTO}} &
+        \multicolumn{1}{m{3.741cm}|}{\centering{ 1950-1952}} &
+        \multicolumn{1}{m{3.635cm}|}{\centering{ 1995-1977}} &
+        \centering\arraybslash{ VARIAÇÃO PERCENTUAL}\\\hline
+        \centering{ Trigo} &
+        \centering{ 427,6} &
+        \centering{ 159,3} &
+        \centering\arraybslash{ {}-62,7}\\
+        \centering{ Arroz} &
+        \centering{ 789,7} &
+        \centering{ 282,3} &
+        \centering\arraybslash{ {}-64,2}\\
+        \centering{ Sorgo} &
+        \centering{ 328,7} &
+        \centering{ 110,9} &
+        \centering\arraybslash{ {}-66,2}\\
+        \centering{ Milho} &
+        \centering{ 372,0} &
+        \centering{ 119,1} &
+        \centering\arraybslash{ {}-68,0}\\\hline
+    \end{supertabular}
+    \legend{Fonte: Sen (2000, p. 240). }
+    \label{tab:alimentos}
+\end{table}
+
+A Tabela \ref{tab:alimentos} é discutida aqui.

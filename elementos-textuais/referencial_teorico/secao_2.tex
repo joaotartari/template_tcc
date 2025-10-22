@@ -1,0 +1,68 @@
+\section{Seção das Citações} % 1 página
+
+Também há outros textos interessantes nessa seção \cite{art:PRADO, book:OHANSSON, book:AMADO}. 
+
+{\centering\bfseries\color{red}
+Citação direta:
+\par}
+
+Citações diretas de até 3 linhas, devem iniciar e terminar por aspas duplas, que pode ser feita pelo comando "\textbf{textquotedbl}". Se o texto original já contiver aspas duplas, substituí-las por aspas simples. 
+
+A indicação da fonte da citação pode estar inserida no texto ou após a citação utilizando o comando "\textbf{citeonline}" ou "\textbf{cite}", como ilustra abaixo.
+
+{\color{red}
+Exemplo:}
+
+Segundo \citeonline{art:BLICKENSTAFF}, {\textquotedbl}Discussão muito relevante desse autor.{\textquotedbl}.
+
+{\color{red}
+ou}
+
+{\textquotedbl}Discussão muito relevante desse autor.{\textquotedbl} \cite{art:BLICKENSTAFF}.
+
+\bigskip
+
+{\centering\bfseries\color{red}
+Citação Direta com mais de três linhas:
+\par}
+
+As citações diretas, no texto, com mais de três linhas, podem ser feitas com o comando "begin\{citacao\}" como segue abaixo no texto.
+
+{\color{red}
+Exemplo:}
+\bigskip
+Sobre algum assunto, \citeonline{art:BLICKENSTAFF} discute:
+
+\begin{citacao}
+Um texto muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito longo, muito.
+\end{citacao}
+
+A seguir uma citação em inglês:
+
+\begin{citacao}[english]
+This text is an example in English language in italic with correct hyphenation. This text is an example in English language in italic with correct hyphenation. This text is an example in English language in italic with correct hyphenation.
+\end{citacao}
+
+\bigskip
+
+\clearpage{\centering\bfseries\color{red}
+Citação Indireta:
+\par}
+
+Para esse tipo de texto, pode-se simplesmente utilizar os comandos  "\textbf{citeonline}" ou "\textbf{cite}".
+
+{\color{red}
+Exemplo:}
+
+Alguma discussão muito relevante \cite{book:GHELLER}. \citeonline{book:AMADO} fala sobre X.
+
+\bigskip
+
+{\centering\bfseries\color{red}
+Citação de Citação:
+\par}
+
+Para essa formulação, pode-se utilizar o comando "\textbf{apudonline}" como segue o texto abaixo.
+
+De acordo com \apudonline{art:PRADO}{book:AMADO} o Serviço de
+Atenção Médico-Sanitário da Suécia tem uma tradição de mais de cem anos.
